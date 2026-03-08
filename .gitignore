@@ -1,0 +1,5 @@
+documents/
+server.js
+package.json
+__pycache__/
+*.pyc
